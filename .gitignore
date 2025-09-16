@@ -1,0 +1,42 @@
+# --- Project-Specific Data ---
+# Ignore the large FAISS vector store. This is the most important rule.
+medical_faiss_index/
+
+# Ignore any compressed archives you might have
+*.zip
+*.rar
+*.7z
+
+
+# --- Python General ---
+# Ignore Python's bytecode cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore log files
+*.log
+
+
+# --- Virtual Environments ---
+# Ignore virtual environment folders, which can be very large
+venv/
+env/
+.venv/
+
+# Ignore environment variable files which might contain secrets
+.env
+
+
+# --- Editor & OS Specific ---
+# Ignore IDE configuration folders
+.idea/
+.vscode/
+
+# Ignore macOS system files
+.DS_Store
+
+# Ignore Windows system files
+Thumbs.db
+desktop.ini
